@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      CAPTURE_REVISION: 'dc300aa7aec9f854c4f92d774add9472c0927eec'
+      CAPTURE_REVISION: '28c36f4c2345402fe2f348bb283b01e41556e299'
       HELPER_URL: https://raw.githubusercontent.com/GoGoKo699/Entanglement-Assistance-Output-Limits/ae79fb2bf56f12c8171100d676b771e635a5013f/verification/hosted_math
     steps:
       - name: Check out the pinned scientific source
