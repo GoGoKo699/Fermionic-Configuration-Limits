@@ -18,6 +18,8 @@ import numpy as np
 import scipy
 from scipy.linalg import expm
 
+from exchange_checks import run_exchange_checks
+
 
 SEED = 20261031
 MATRIX_TOL = 1e-12
@@ -424,6 +426,7 @@ def run_checks() -> dict:
     perturbations = check_connected_perturbations(data)
     covariance_example = check_covariance_example(data)
     constants = check_chernoff_constants()
+    exchange = run_exchange_checks(require)
     return {
         "report_format": 1,
         "status": "passed",
@@ -437,6 +440,7 @@ def run_checks() -> dict:
         "connected_perturbations": perturbations,
         "covariance_counterexample": covariance_example,
         "equal_accuracy_example": constants,
+        "exchange_ring": exchange,
         "limits": (
             "Finite floating-point checks validate signs, spectra and representation conventions. "
             "The random Gaussian ensemble is not a proof of a universal bound or a Gaussian optimization. "

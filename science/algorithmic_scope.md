@@ -51,6 +51,12 @@ gives the same energy target for the easy trial and the unrestricted-rank lower 
 
 This reasoning does not assert a uniform gap of $`H_\lambda`$, efficient exact preparation of its ground state, or high global fidelity between its ground state and the trial. None is needed for the fixed-density comparison.
 
+## Configurations and one-shot projection on the exchange ring
+
+For uniform spin exchange the physical output has one electron per site. Configurations can use any orbitals on both spin modes of all sites. Determinants in a nonorthogonal expansion may individually leave the physical subspace. The lower bound uses the one-electron-per-site property of their *sum*. A spin-only Jordan–Wigner encoding defines a different set of Gaussian states.
+
+Charge K terms when the successful output is given as a global determinant expansion. When the input is an orthogonal K-configuration seed followed by one coherent occupancy filter, also charge its acceptance probability a, giving 1/a mean fresh attempts per accepted output. The theorem does not charge a classical projected ansatz that way, and it gives no shot bound for a different adaptive, reversible or deterministic preparation. The exact dimer witness and the matched-accuracy block trial appear in the [uniform-ring proof](exchange_ring.md).
+
 ## Which output representations are constrained?
 
 | Output contract | Allowed optimization | Applicable conclusion |
