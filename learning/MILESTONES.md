@@ -455,7 +455,7 @@ The first phase integrates its ingredients in M12. The second culminates in M30.
 
 **Central question:** Can the easy trial and the lower bound be compared at one accuracy in a genuinely coupled family?
 
-**Understanding target:** Explain the fixed-strength adjacent-block hopping, its norm and noncommutativity witness, and the choices $`2\delta\le\epsilon\lt q-2\delta`$ or the orthogonal endpoint $`1/2-2\delta`$. Distinguish preparing a certified trial from preparing the exact perturbed ground state.
+**Understanding target:** Explain the fixed-strength adjacent-block hopping, its norm and noncommutativity witness, and the choices $`2\delta\le\epsilon\lt q-2\delta`$ or the orthogonal endpoint $`1/2-2\delta`$. Distinguish preparing a certified trial from preparing the exact perturbed ground state. For uniform exchange, compute the Néel and dimer densities and explain how cutting into open 16-site blocks gives one ground-relative tolerance for both resources. [Exchange comparison](../science/exchange_ring.md#comparison-at-the-same-energy-accuracy).
 
 **Earlier dependencies and story role:** [M02](#m02), [M12](#m12), [M19](#m19), [M23](#m23), [M27](#m27). This integrates locality, coupling, and approximation into the final physical comparison.
 
@@ -471,7 +471,7 @@ The first phase integrates its ingredients in M12. The second culminates in M30.
 
 **Central question:** How can an exponentially large Gaussian expansion coexist with an easy classical and quantum description of the same trial?
 
-**Understanding target:** Explain the exact geminal product and doubles-cluster identity using commuting nilpotent block excitations, the compact matrix-product description, and the charged non-Gaussian basis change that makes the trial one configuration. Separate explicit output records, quantum shots, solver operations, and full-state preparation costs.
+**Understanding target:** Explain the exact geminal product and doubles-cluster identity using commuting nilpotent block excitations, the compact matrix-product description, and the charged non-Gaussian basis change that makes the trial one configuration. Separate explicit output records, quantum shots, solver operations, and full-state preparation costs. Work out why three orthogonal input determinants give an exact pair of dimers with probability three quarters under coherent single-occupancy projection. [Worked exchange example](MCARDLE_BRIDGE.md#worked-exchange-ring-example).
 
 **Earlier dependencies and story role:** [M05](#m05), [M12](#m12), [M14](#m14), [M19](#m19), [M24](#m24), [M28](#m28). This consolidates the constructive alternatives and the resource boundaries of the negative result.
 
@@ -490,6 +490,8 @@ The first phase integrates its ingredients in M12. The second culminates in M30.
 **Understanding target:** Give one connected account of the local construction, inherited target theorems, subset-to-energy mechanism, distinct orthogonal and unrestricted conclusions, mixed-source certificate, and equal-accuracy perturbation result. Explain the advance from target fidelity to all-low-energy constraints while retaining the compact classical alternatives and the absence of an unrestricted computational-hardness or quantum-advantage claim.
 
 **Earlier dependencies and story role:** [M12](#m12), [M19](#m19), [M23](#m23), [M25](#m25), [M26](#m26), [M28](#m28), [M29](#m29). This integrates the two phases into the project's scientific contribution and its limits.
+
+**Exchange-ring test:** Explain why a four-electron Slater has two-particle contraction rank six. Show how the same contraction splits a physical spin state into its six two-site Schmidt matrices. Identify which step needs one electron per site and which permits arbitrary orbital rotations. [Particle and spin cuts](../science/exchange_ring.md#arbitrary-nonorthogonal-slater-determinants).
 
 **Conceptual connection:** A state can be easy to prepare and describe, and locally certifiable, while every sufficiently accurate explicit global Gaussian expansion is exponentially large. Representation choice, physical accuracy, and information access jointly determine what that statement means.
 

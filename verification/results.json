@@ -1,9 +1,9 @@
 {
   "report_format": 1,
   "status": "passed",
-  "checks_passed": 973,
+  "checks_passed": 1036,
   "environment": {
-    "python": "3.12.14",
+    "python": "3.12.16",
     "numpy": "2.3.5",
     "scipy": "1.17.0"
   },
@@ -171,6 +171,99 @@
     "unrestricted_prefactor": "8 / (9 * (m + 1))",
     "chernoff_optimizer_beta": 0.5546312281678395,
     "chernoff_expression_residual": 2.7755575615628914e-17
+  },
+  "exchange_ring": {
+    "rings": [
+      {
+        "sites": 4,
+        "ground_energy_per_site": -0.5000000000000001,
+        "best_energy_by_selected_dimension": [
+          -0.25,
+          -0.30177669529663687,
+          -0.3415063509461097,
+          -0.4045084971874737,
+          -0.4557189138830738,
+          -0.5
+        ]
+      },
+      {
+        "sites": 6,
+        "ground_energy_per_site": -0.4671292729553325
+      },
+      {
+        "sites": 8,
+        "ground_energy_per_site": -0.4563866761171471
+      }
+    ],
+    "exterior_contractions": {
+      "neel": {
+        "particle_cut_rank": 6,
+        "spin_cut_ranks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "dimer": {
+        "particle_cut_rank": 18,
+        "spin_cut_ranks": [
+          1,
+          4,
+          4,
+          4,
+          4,
+          1
+        ]
+      },
+      "generic_spin": {
+        "particle_cut_rank": 24,
+        "spin_cut_ranks": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "delocalized_slater": {
+        "particle_cut_rank": 6
+      }
+    },
+    "coherent_projection": [
+      {
+        "dimers": 1,
+        "acceptance_by_dimension": [
+          0.5,
+          0.9999999999999998
+        ]
+      },
+      {
+        "dimers": 2,
+        "acceptance_by_dimension": [
+          0.25,
+          0.4999999999999999,
+          0.7500000000000001,
+          1.0
+        ]
+      },
+      {
+        "dimers": 3,
+        "acceptance_by_dimension": [
+          0.125,
+          0.24999999999999994,
+          0.37500000000000006,
+          0.5,
+          0.6250000000000001,
+          0.7500000000000001,
+          0.8749999999999998,
+          0.9999999999999998
+        ]
+      }
+    ]
   },
   "limits": "Finite floating-point checks validate signs, spectra and representation conventions. The random Gaussian ensemble is not a proof of a universal bound or a Gaussian optimization. The analytic proofs establish the asymptotic statements; the two-block perturbation data make no thermodynamic gap or ground-state preparation claim."
 }

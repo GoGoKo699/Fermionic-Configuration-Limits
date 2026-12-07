@@ -39,3 +39,5 @@ The [primary-source comparison](related_work.md) records the precise versions, t
 - [VO24: orbital-optimized participation complexity](related_work.md#VO24).
 - [HATH24: Gaussian-assisted low-energy circuit depth](related_work.md#HATH24).
 - [HTS26: non-Gaussianity tests and witnesses](related_work.md#HTS26).
+
+[Uniform exchange and projected determinants](related_work.md#uniform-exchange-and-projected-determinants) compares separable spin energy witnesses, finite lattice SQD studies, Gutzwiller correlations and the charged digital occupancy filter.

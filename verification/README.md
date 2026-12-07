@@ -6,7 +6,7 @@ These checks complement the proofs. A finite random ensemble cannot establish a 
 
 ## Reproduce the run
 
-The recorded environment is CPython 3.12.14, NumPy 2.3.5, and SciPy 1.17.0. The third-party packages are pinned in [requirements.txt](requirements.txt), and [.python-version](.python-version) records the Python version. From the repository root, use an isolated environment and run:
+The combined checks were run with CPython 3.12.16, NumPy 2.3.5 and SciPy 1.17.0. The project pins the third-party packages in [requirements.txt](requirements.txt) and the original CPython 3.12.14 interpreter in [.python-version](.python-version). From the repository root, use an isolated environment and run:
 
 ```bash
 python3.12 -m venv /tmp/fcl-verify
@@ -28,7 +28,7 @@ The random seed is fixed at `20261031`. No network access, quantum hardware, ext
 
 ## Recorded results
 
-The recorded run passed **973 checks** with the pinned versions above. Its local spectrum was zero once, one four times, two nine times, and five twice. The exact Gaussian map and Clifford preparation had zero vector residual; the number-conserving preparation residual was approximately $`1.1\times10^{-16}`$. The determinant saturator had energy exactly $`1/2`$ and saturated the tested heat-kernel values to floating-point precision.
+The recorded run passed **1,036 checks** with the recorded environment above. Its local spectrum was zero once, one four times, two nine times, and five twice. The exact Gaussian map and Clifford preparation had zero vector residual; the number-conserving preparation residual was approximately $`1.1\times10^{-16}`$. The determinant saturator had energy exactly $`1/2`$ and saturated the tested heat-kernel values to floating-point precision.
 
 All 100 random Gaussian samples satisfied every tested subset and heat-kernel inequality. The selected orbital spaces gave the four variational energies displayed below. For the connected two-block systems at couplings $`1/64`$, $`1/32`$, and $`1/16`$, the ground energies were approximately $`-3.05176\times10^{-5}`$, $`-1.22070\times10^{-4}`$, and $`-4.88281\times10^{-4}`$, while the simple trial retained energy zero. The two covariance-example states had matching two-point matrices and total energies zero and two.
 
@@ -64,6 +64,12 @@ A passive orbital rotation produces the explicit determinant saturator and an or
 ```
 
 These examples test the orthogonal-space inequality in the range where it constrains the energy, rather than only at random high-energy states. The script checks both the optimized entropy bound and the operator-norm-to-positive-trace step.
+
+## Exchange ring and projection
+
+The same entry point runs [exchange_checks.py](exchange_checks.py). It diagonalizes four-, six- and eight-site rings, checks the two disjoint matching averages against each state's exchange energy, and enumerates every subset size in the four-site, zero-spin-component occupation basis. The four-site ground density is −0.5 in units of J. The Néel and dimer densities are −0.25 and −0.375 on all three rings.
+
+For four electrons the script builds the exterior contraction matrix using the antisymmetric ordering signs. It compares its rank to the sum of spin Schmidt ranks across all balanced cuts. The Néel string, two dimers and a generic spin state give ranks 6, 18 and 24. A separately generated delocalized complex Slater determinant gives rank 6. For one, two and three dimers it checks orthogonality of the input determinant choices, the accepted vector and the success probability for each positive K up to the full basis size. The [ring theorem](../science/exchange_ring.md) gives the all-input and all-size conclusions.
 
 ## Tolerances and limits
 

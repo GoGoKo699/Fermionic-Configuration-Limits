@@ -18,6 +18,9 @@ Canonical entrypoints:
   subexponential orthogonal configuration energy floor.
 - science/perturbations.md: norm-perturbation transfer, equal energy accuracy,
   connected noncommuting hopping family and explicit constant example.
+- science/exchange_ring.md: uniform spinful Heisenberg ring at single occupancy,
+  sharp subexponential Slater energy floor, particle contraction and balanced
+  spin-cut proof, common energy accuracy and exact one-shot dimer projection.
 - science/local_certification.md: trusted local measurement, exact one-sided
   sample count, pure-state certificate, closed-convex-hull mixed-state
   guarantee, covariance counterexample and full-copy resource accounting.
@@ -66,7 +69,12 @@ Preserve these distinctions when explaining or editing:
   is inherited from Wei et al., with an unspecified absolute prefactor.
 - Every exponential-rate formula has its stated energy range. Do not extend
   binary relative entropy beyond the permitted Chernoff parameter regime.
-- Energies are per four-mode block; divide by four for energy per mode.
+- Block energies are per four-mode block. Exchange energies are per spin site.
+  The ring has two physical spin modes per site, and the nonorthogonal
+  Slater theorem requires exact single occupancy of the final state.
+- A one-shot coherent occupancy projection charges failed attempts. Its
+  exact dimer acceptance frontier is min(1, K / 2^m) for orthogonal K-term
+  inputs. This is separate from the unconditional unprojected Slater theorem.
 - Two-body fermionic interactions can involve four modes. No two-qubit
   locality statement is implied.
 - The ground state is easy to prepare and has compact classical product,

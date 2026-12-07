@@ -11,6 +11,8 @@ The model has four modes per block and bounded, number-conserving two-body fermi
 
 prepared with $`O(m)`$ gates and constant parallel depth. Weak finite-range hopping connects the blocks while preserving a separation at the same fixed energy-density target. The state also has compact classical product, geminal, coupled-cluster and tensor-network descriptions. The resource constrained here is the length of a **global linear expansion in Gaussian states**.
 
+The same obstruction occurs on the **uniform antiferromagnetic Heisenberg ring** with one spinful electron per site. Any fixed improvement on the Néel energy density of −J/4 requires exponentially many Slater determinants, even with separately optimized orbitals. Selecting single occupancy after preparing an orthogonal configuration seed trades terms for acceptance probability. The optimal probability of obtaining an exact array of m singlets from at most K orthogonal Gaussian configurations is min(1, K/2ᵐ). [Exchange-ring proof and attaining preparation](science/exchange_ring.md).
+
 ## Principal results
 
 Write $`H_0`$ for the explicit Hamiltonian with ground energy zero, $`P_j=\vert M\rangle\langle M\vert _j`$ for its block ground-state projectors, and $`D_m=\sum_j(I-P_j)`$. The [model proof](science/model.md) establishes $`0\le D_m\le H_0`$. Energies below are per four-mode block.
@@ -67,6 +69,7 @@ The [scientific overview](science/README.md) connects the physical question, pro
 | Why do arbitrary nonorthogonal expansions need exponentially many terms? | [Gaussian rank at fixed energy density](science/gaussian_rank.md) |
 | What stronger statement holds for orthogonal configurations? | [Orthogonal configuration theorem](science/orthogonal_configurations.md) |
 | Does the obstruction survive connected interactions at matched accuracy? | [Perturbation transfer and explicit family](science/perturbations.md) |
+| What does uniform exchange cost in determinants or projection attempts? | [Sharp Néel floor, Slater border rank and exact singlet heralding](science/exchange_ring.md) |
 | What can a local measurement certify? | [Finite-confidence and mixed-state guarantees](science/local_certification.md) |
 | Which algorithms and resource models are constrained? | [Algorithmic scope and compact classical alternatives](science/algorithmic_scope.md) |
 | Which results are imported, and how does this differ from earlier work? | [Primary comparisons](references/related_work.md), [citation index](references/README.md), and [bibliography](references/bibliography.bib) |
@@ -84,7 +87,7 @@ The [30-milestone map](learning/MILESTONES.md) gives a common route through the 
 | Phase | Milestones | Understanding developed |
 | --- | --- | --- |
 | Background and preliminaries | [M01–M12](learning/MILESTONES.md#m01) | Occupations, determinants, Gaussian states, variational energy, product structure, measurements, and a synthesis of the representation question. |
-| Narrative and innovation | [M13–M30](learning/MILESTONES.md#m13) | The exact model, both lower-bound mechanisms, border-rank limits, local certification, connected perturbations, compact alternatives, and the final scientific synthesis. |
+| Narrative and innovation | [M13–M30](learning/MILESTONES.md#m13) | The exact model, both lower-bound mechanisms, border-rank limits, local certification, connected perturbations, exchange-ring energies, single-occupancy projection, and compact alternatives. |
 
 Each milestone states its question, understanding target, earlier dependencies, conceptual connection, and source pointers. The science pages above remain the authoritative statements and proofs; the bridge explains how their ingredients fit together.
 
@@ -97,7 +100,7 @@ python -m pip install -r verification/requirements.txt
 python verification/checks.py
 ```
 
-The [verification guide](verification/README.md) documents the environment, checks, expected outputs and numerical tolerances. The recorded run passes 973 checks of the CAR conventions, spectrum, preparation, Gaussian examples, variational spaces, connected links, quoted constants and covariance counterexample. These finite checks support the algebraic conventions and examples. The universal and asymptotic claims follow from the written proofs and attributed theorems.
+The [verification guide](verification/README.md) documents the environment, checks, expected outputs and numerical tolerances. The recorded run passes 1,036 checks, including the block spectra, Gaussian and variational examples, signed exterior contractions, exchange energies and projected singlet probabilities. These finite checks support the algebraic conventions and examples. The universal and asymptotic claims follow from the written proofs and attributed theorems.
 
 ## Scope
 

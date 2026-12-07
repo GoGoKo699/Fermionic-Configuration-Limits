@@ -487,6 +487,14 @@ A copy count independent of $`m`$ at fixed $`\eta,\alpha`$ is compatible with ex
 
 QSCI, SQD, or nonorthogonal determinant methods are constrained when their final successful output belongs to the stated global linear representation. Granting exact sampling, optimal orbitals, and exact projected diagonalization cannot overcome an obstruction already present in that output class. Keeping a compact product, cluster expression, geminal description, or tensor network changes the representation being counted. The [algorithmic scope](../science/algorithmic_scope.md) states these boundaries precisely.
 
+## Worked exchange-ring example
+
+Use the review's configuration-interaction expansion in §III.C.3 (printed pp. 15–16, Eq. 32) on four sites with eight spin orbitals and one electron per site. A Néel string has energy −J/4 per site. Instead prepare a singlet on sites 1 and 2, and another on 3 and 4. Each aligned bond has exchange energy −3J/4. The two connecting bonds have zero mean exchange because one end of each belongs to an independent singlet. The dimer product therefore has energy −3J/8 per site. This calculation uses the same coupling on every bond.
+
+To see the two kinds of cuts, take two of the four particles out of their exterior wavefunction. Removing particles from sites 1 and 2 gives a spin coefficient matrix of rank one for the dimer product. Removing them from sites 1 and 3 cuts both singlets and gives rank four. The six choices of sites give ranks 1, 4, 4, 4, 4, 1. Their sum is 18. A four-electron Slater determinant gives particle contraction rank six even after an arbitrary orbital rotation, so at least three such determinants are needed. This calculation gives a lower bound. The asymptotic proof counts the entangled pairs severed by typical balanced cuts on a longer ring. [Contraction proof](../science/exchange_ring.md#arbitrary-nonorthogonal-slater-determinants).
+
+The review's state-preparation and measurement discussion (§V.B and §V.B.2) suggests another question. What changes when occupancy is filtered physically? Place two opposite-spin electrons in the bonding orbital of a dimer. Coherent selection of one electron per site produces a singlet with probability one half. With two independent dimers the probability is one quarter. The antibonding choice gives the same accepted state with a sign change. A sign-corrected superposition of three orthogonal product choices raises acceptance to three quarters. Four choices make the preparation deterministic. A spin measurement that records which spin occupies each site would destroy the desired coherence. [Exact construction and all-K converse](../science/exchange_ring.md#the-price-of-a-single-occupancy-projection).
+
 <a id="scope"></a>
 
 ## 14. The integrated conclusion and routes to the proofs
@@ -500,6 +508,7 @@ This is a worst-case theorem for an explicit family and a specified representati
 | Signs, spectrum, Gaussian equivalence, and exact preparation | [Model](../science/model.md) |
 | Subset fidelity, orthogonal trace bound, and optimal determinant | [Orthogonal configurations](../science/orthogonal_configurations.md) |
 | Uniform rank input, weak overlap, conditioning, and energy lift | [Gaussian rank](../science/gaussian_rank.md) |
+| A uniform exchange ring, nonorthogonal Slater counts and coherent charge filtering | [Exchange and configurations](../science/exchange_ring.md) |
 | Equal accuracy and a connected noncommuting family | [Perturbations](../science/perturbations.md) |
 | Finite confidence, mixtures, and the covariance counterexample | [Local certification](../science/local_certification.md) |
 | Algorithms and charged resources | [Algorithmic scope](../science/algorithmic_scope.md) |

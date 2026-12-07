@@ -63,6 +63,14 @@ There is therefore a nonempty interval of fixed accuracies for which the explici
 
 This argument concerns a certified trial, and it does not require a theorem about the exact perturbed ground state's circuit depth or spectral gap. Keeping that distinction avoids attributing more to norm perturbation theory than it establishes.
 
+## Uniform antiferromagnetic exchange
+
+The [uniform-ring proof](exchange_ring.md) uses the standard nearest-neighbor exchange Hamiltonian on a spinful fermionic chain with one electron per site. The even and odd bonds each form a disjoint singlet test. If the energy density beats the Néel value of −J/4, one of these matchings has mean singlet probability above one half. This produces a sharp asymptotic energy floor for every subexponential orthogonal Gaussian expansion.
+
+For arbitrarily nonorthogonal Slaters, a particle contraction splits into spin Schmidt matrices across all balanced site cuts. A positive density of favored singlet bonds crossing those cuts forces their average rank to grow exponentially. The argument holds even for Slater border rank, with no bound on the orbital Gram condition number. A spin-block product reaches a fixed ground-relative energy tolerance with linear preparation size.
+
+Another alternative is to impose one electron per site by physically projecting a coherent input. Each accepted outcome then carries a probability cost. For an exact alternating singlet array, a superposition of bonding and antibonding determinants attains the optimal tradeoff between orthogonal input dimension and acceptance.
+
 ## A locally accessible certificate
 
 [The certification protocol](local_certification.md) chooses one block uniformly at random on each independent copy and measures its bounded local energy. The resulting estimator targets the energy density directly. Its outcome range is independent of system size, yielding a copy count independent of $`m`$ at fixed statistical slack and confidence. Each copy contains $`4m`$ modes. The explicit product source costs $`O(m)`$ preparation gates per copy, while an unknown source's preparation cost is charged separately.
