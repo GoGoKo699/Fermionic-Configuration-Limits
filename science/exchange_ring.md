@@ -56,12 +56,12 @@ The trace argument on the original Gaussian list needs orthogonality. To handle 
 F_\psi:\bigwedge^k V^*\longrightarrow\bigwedge^{L-k}V.
 ```
 
-For a single determinant the image is the exterior power of order $`L-k`$ of its $`L`$-dimensional occupied space. Its dimension is $`B=\binom{L}{k}`$. By linearity and rank subadditivity, $`K`$ determinants give $`\operatorname{rank}F_\psi\le KB`$. This inequality also holds for limits of such sums because every minor of order $`KB+1`$ vanishes throughout the sequence. No condition on orbital overlaps or coefficients enters.
+For a single determinant the image is the exterior power of order $`L-k`$ of its $`L`$-dimensional occupied space. Its dimension is $`B=\binom{L}{k}`$. By linearity and rank subadditivity, $`K`$ determinants give $`\mathrm{rank}F_\psi\le KB`$. This inequality also holds for limits of such sums because every minor of order $`KB+1`$ vanishes throughout the sequence. No condition on orbital overlaps or coefficients enters.
 
 **Cut the sites.** When $`\psi`$ has one electron per site, contraction with two spin modes of one site gives zero. Contracting $`k`$ distinct sites $`A`$ leaves no particle on those sites and one on every remaining site. Different $`A`$ occupy disjoint blocks on both sides of the contraction matrix. Inside such a block the entries are the spin amplitudes arranged by assignments on $`A`$ and its complement. The exterior reordering sign depends only on the subset of sites. Thus the block's matrix rank is the spin Schmidt rank $`R_{A}`$ of $`\psi`$ across that cut. Averaging uniformly over all balanced cuts gives
 
 ```math
-K\ge \frac{\operatorname{rank}F_\psi}{B}
+K\ge \frac{\mathrm{rank}F_\psi}{B}
 =\frac{1}{B}\sum_{\lvert A\rvert=k}R_{A}.
 ```
 
